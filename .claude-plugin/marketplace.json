@@ -1,0 +1,18 @@
+{
+  "name": "qkyrie-plugins",
+  "owner": {
+    "name": "Quinten De Swaef"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "bug-hunt",
+      "description": "Adversarial bug finding using 3 isolated agents (Hunter, Skeptic, Referee) to find and verify real bugs with high fidelity",
+      "source": "./plugins/bug-hunt",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

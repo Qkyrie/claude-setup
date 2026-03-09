@@ -1,0 +1,8 @@
+{
+  "name": "bug-hunt",
+  "description": "Adversarial bug finding using 3 isolated agents (Hunter, Skeptic, Referee)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Quinten De Swaef"
+  }
+}
